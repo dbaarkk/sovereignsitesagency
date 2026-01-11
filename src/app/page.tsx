@@ -138,13 +138,24 @@ function Navbar() {
 
             <div className="hidden md:flex items-center gap-8">
               {navLinks.map((link) => (
-                <a
-                  key={link.name}
-                  href={link.href}
-                  className="text-sm text-white/60 hover:text-white transition-colors duration-300"
-                >
-                  {link.name}
-                </a>
+                link.href.startsWith("/") ? (
+                  <Link
+                    key={link.name}
+                    href={link.href}
+                    className="flex items-center gap-1.5 text-sm text-white/60 hover:text-white transition-colors duration-300"
+                  >
+                    {link.icon && <link.icon className="w-4 h-4" />}
+                    {link.name}
+                  </Link>
+                ) : (
+                  <a
+                    key={link.name}
+                    href={link.href}
+                    className="text-sm text-white/60 hover:text-white transition-colors duration-300"
+                  >
+                    {link.name}
+                  </a>
+                )
               ))}
             </div>
 
