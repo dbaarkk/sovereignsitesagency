@@ -45,10 +45,13 @@ function CustomCursor() {
   );
 }
 
+import { Github } from "lucide-react";
+
 const navLinks = [
   { name: "Services", href: "#services" },
   { name: "About", href: "#about" },
   { name: "Contact", href: "#contact" },
+  { name: "GitHub", href: "/connect-github", icon: Github },
 ];
 
 const services = [
