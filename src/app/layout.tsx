@@ -5,6 +5,7 @@ import ErrorReporter from "@/components/ErrorReporter";
 import Script from "next/script";
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://sovereign-sites.vercel.app"),
   title: "Sovereign Sites | Premium Web Development Agency",
   description: "We engineer high-conversion websites that transform businesses. Premium web development, SEO, and digital solutions.",
   icons: {
