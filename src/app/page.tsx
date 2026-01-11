@@ -2,7 +2,8 @@
 
 import { motion, useScroll, useTransform } from "framer-motion";
 import { useRef, useState, useEffect } from "react";
-import { ArrowUpRight, Menu, X, ChevronRight, Mail, MapPin, Phone } from "lucide-react";
+import { ArrowUpRight, Menu, X, ChevronRight, Mail, MapPin, Phone, Github } from "lucide-react";
+import Link from "next/link";
 
 function CustomCursor() {
   const [position, setPosition] = useState({ x: 0, y: 0 });
