@@ -46,8 +46,6 @@ function CustomCursor() {
   );
 }
 
-import { Github } from "lucide-react";
-
 const navLinks = [
   { name: "Services", href: "#services" },
   { name: "About", href: "#about" },
