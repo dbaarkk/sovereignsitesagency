@@ -185,14 +185,26 @@ function Navbar() {
           >
             <div className="flex flex-col gap-4">
               {navLinks.map((link) => (
-                <a
-                  key={link.name}
-                  href={link.href}
-                  onClick={() => setIsOpen(false)}
-                  className="text-lg text-white/80 hover:text-white transition-colors"
-                >
-                  {link.name}
-                </a>
+                link.href.startsWith("/") ? (
+                  <Link
+                    key={link.name}
+                    href={link.href}
+                    onClick={() => setIsOpen(false)}
+                    className="flex items-center gap-2 text-lg text-white/80 hover:text-white transition-colors"
+                  >
+                    {link.icon && <link.icon className="w-5 h-5" />}
+                    {link.name}
+                  </Link>
+                ) : (
+                  <a
+                    key={link.name}
+                    href={link.href}
+                    onClick={() => setIsOpen(false)}
+                    className="text-lg text-white/80 hover:text-white transition-colors"
+                  >
+                    {link.name}
+                  </a>
+                )
               ))}
               <button
                 onClick={() => {
